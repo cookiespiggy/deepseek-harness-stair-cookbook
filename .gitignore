@@ -1,0 +1,12 @@
+# 依赖：教程运行时本地 `npm install` 即可，无需入库
+node_modules/
+
+# 锁文件可按需保留，这里忽略以避免平台差异噪音
+package-lock.json
+pnpm-lock.yaml
+
+# macOS
+.DS_Store
+
+# 日志
+*.log

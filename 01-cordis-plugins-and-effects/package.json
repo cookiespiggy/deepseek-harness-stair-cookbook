@@ -1,0 +1,13 @@
+{
+  "name": "01-cordis-plugins-and-effects",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cordis 基础：Context、插件、effect 生命周期",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cordis": "4.0.0-rc.8"
+  }
+}

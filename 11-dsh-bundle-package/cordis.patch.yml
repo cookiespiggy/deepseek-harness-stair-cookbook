@@ -1,0 +1,11 @@
+# 阶梯 11：bundle 的补丁文件。
+#
+# dsh 在组合一棵插件树时，会把一个 bundle 的 patch「插入」到 profile 之上。
+# 这里用 insert 演示：在 base bundle 已提供的核心能力之上，再挂一个你自己的插件。
+#
+# 把下面这一行的 name 换成你自己的插件包名（先 npm link 好）。
+# id 是它在树里的唯一标识；同 id 后写覆盖前写。
+
+insert:
+  - id: my-plugin
+    name: 'dsh-plugin-first'

@@ -1,0 +1,22 @@
+# 阶梯 04：dsh 解剖与 cordis.yml 组合。
+#
+# 这一份是「配置补丁（patch）」：它会被叠加在 headless profile 之上。
+# 注意这一行和 base bundle 里的 llm-deepseek 行「id 相同」，因此这里整体替换
+# 了它的 config（不是深合并）。运行后从 dump 里能看到 thinking/reasoningEffort
+# 变成了下面的值。
+#
+# 运行（无需 API Key）：
+#   cd ../deepseek-harness
+#   pnpm dsh --dump-config --profile headless --patch /abs/path/to/04-dsh-anatomy-and-config/cordis.yml
+#
+# 你会看到一棵「组合后的插件树」，每行是一个被挂载的插件。这就是 dsh 的全部：
+# 一棵树，由多层 YAML 叠加而成。
+
+- id: llm-deepseek
+  name: '@deepseek-ai/dsh-llm-deepseek'
+  config:
+    thinking: disabled
+    reasoningEffort: low
+    models:
+      - id: deepseek-v4-flash
+        contextWindow: 128000

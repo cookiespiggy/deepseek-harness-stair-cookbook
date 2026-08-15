@@ -1,0 +1,9 @@
+# 阶梯 10：挂载 fs 观察插件（方式 A）。
+#
+# 方式 B（替换 provider）的 cordis.yml 是把 base bundle 里的
+#   - id: fs-local
+#     name: '@deepseek-ai/dsh-fs-local'
+# 这一行换成你自己的 provider 包名，tool-fs 等消费方无需改动。
+
+- id: fs-observer
+  name: 'dsh-fs-observer'

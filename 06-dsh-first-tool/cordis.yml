@@ -1,0 +1,8 @@
+# 阶梯 06：把工具插件挂到 dsh。
+#
+# 和 05 一样：先把本目录做成一个包并 link，再用 id + name 指向它。
+# 插件加载后，会调用 ctx.tools.register(...) 注册 current_time 工具，
+# 于是模型在运行任务时就「看得懂、调得动」这个工具了。
+
+- id: first-tool
+  name: 'dsh-tool-first'

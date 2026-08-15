@@ -1,0 +1,16 @@
+# 阶梯 12：让 agent 能「修改它自己」——Cordis 自修改工具集。
+#
+# 这一份挂载两样东西：
+#   1) @deepseek-ai/dsh-cordis-host-runner —— 提供 ctx.dynamic、vm 沙箱与广播；
+#      没有它，下面的工具集不会激活。
+#   2) @deepseek-ai/dsh-tool-cordis       —— 提供五个模型工具：
+#      cordis_inspect / cordis_define / cordis_run / cordis_stop / cordis_undefine
+#
+# 运行后，模型可以用这些工具检视、定义并运行「动态插件」，从而改写自己
+# 正在运行的运行时（官方立场：视同 bash 权限，沙箱只隔离 globals 而非安全边界）。
+
+- id: cordis-host-runner
+  name: '@deepseek-ai/dsh-cordis-host-runner'
+
+- id: tool-cordis
+  name: '@deepseek-ai/dsh-tool-cordis'

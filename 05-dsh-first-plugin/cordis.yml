@@ -1,0 +1,19 @@
+# 阶梯 05：把你的插件挂到 dsh。
+#
+# 要让 dsh 加载一个「你自己的插件」，做法是：先把插件做成一个 npm 包
+# （本目录的 package.json + src/first-plugin.ts 就是这样一个包），
+# 再在这份 cordis.yml 里用「id + name」指向它的包名。
+#
+# 关键字段：
+#   id    —— 这行插件在树里的唯一标识（同 id 后写覆盖前写）。
+#   name  —— 要挂载的插件包名（即下面 package.json 的 "name"）。
+#           ⚠️ 请把它改成你实际发布 / link 后的包名。
+#
+# 运行（需先构建 dsh，见手册根 README）：
+#   cd ../deepseek-harness
+#   pnpm dsh --profile headless --patch /abs/path/05-dsh-first-plugin/cordis.yml "<你的任务>"
+#
+# 观察：终端里会出现 [first-plugin] 开头的日志。
+
+- id: first-plugin
+  name: 'dsh-plugin-first'

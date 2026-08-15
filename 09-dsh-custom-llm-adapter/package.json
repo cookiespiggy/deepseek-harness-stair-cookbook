@@ -1,0 +1,12 @@
+{
+  "name": "dsh-custom-llm-adapter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "阶梯 09：自定义 LLM 适配器示例包",
+  "main": "src/custom-llm-adapter.ts",
+  "dependencies": {
+    "@deepseek-ai/cordis": "workspace:*",
+    "@deepseek-ai/dsh-llm": "workspace:*"
+  }
+}

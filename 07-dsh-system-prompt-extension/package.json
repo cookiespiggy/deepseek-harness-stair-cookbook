@@ -1,0 +1,11 @@
+{
+  "name": "dsh-system-prompt-extension",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "阶梯 07：dsh 系统提示扩展示例包",
+  "main": "src/system-prompt-extension.ts",
+  "dependencies": {
+    "@deepseek-ai/cordis": "workspace:*"
+  }
+}

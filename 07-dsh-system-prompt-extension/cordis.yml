@@ -1,0 +1,4 @@
+# 阶梯 07：挂载系统提示扩展插件。
+
+- id: system-prompt-extension
+  name: 'dsh-system-prompt-extension'

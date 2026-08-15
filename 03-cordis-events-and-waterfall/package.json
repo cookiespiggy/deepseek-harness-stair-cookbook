@@ -1,0 +1,13 @@
+{
+  "name": "03-cordis-events-and-waterfall",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cordis 基础：事件与 waterfall 拦截点",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cordis": "4.0.0-rc.8"
+  }
+}

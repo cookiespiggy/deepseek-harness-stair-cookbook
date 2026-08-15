@@ -1,0 +1,11 @@
+{
+  "name": "dsh-tool-first",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "阶梯 06：第一个 dsh 模型工具示例包",
+  "main": "src/first-tool.ts",
+  "dependencies": {
+    "@deepseek-ai/cordis": "workspace:*"
+  }
+}

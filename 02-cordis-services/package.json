@@ -1,0 +1,13 @@
+{
+  "name": "02-cordis-services",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cordis 基础：Service 子类、provide/inject、声明合并",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cordis": "4.0.0-rc.8"
+  }
+}

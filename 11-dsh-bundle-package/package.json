@@ -1,0 +1,12 @@
+{
+  "name": "dsh-bundle-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "阶梯 11：把插件打包成可安装的 bundle",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

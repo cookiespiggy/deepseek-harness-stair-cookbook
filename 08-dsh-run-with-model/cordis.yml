@@ -1,0 +1,24 @@
+# 阶梯 08：跑一个完整的 headless turn（需要 DEEPSEEK_API_KEY）。
+#
+# 本补丁复用 headless profile 已提供的 agent-spine，只是把 persona 换成
+# 一个中文助手设定。配合 --profile headless，dsh 会：认领任务 → 进入 turn →
+# 组装提示 + 工具 → 调用模型 → 执行工具 → 直到任务完成。
+#
+# 运行（需要 API Key）：
+#   export DEEPSEEK_API_KEY=sk-...
+#   cd ../deepseek-harness
+#   pnpm dsh --profile headless --patch /abs/path/08-dsh-run-with-model/cordis.yml "用一句话介绍你自己"
+
+- id: agent-spine
+  name: '@deepseek-ai/dsh-agent-spine-demo'
+  config:
+    agents:
+      - id: main
+        provider: deepseek-official
+        model: deepseek-v4-flash
+        cwd: !!js process.cwd()
+    workspaceContext:
+      maxBytes: 65536
+    persona: |
+      你是 DeepSeek Harness 的中文助手，由 dsh 驱动。
+      回答简洁、准确；需要动手时用可用工具，并简要说明你在做什么。

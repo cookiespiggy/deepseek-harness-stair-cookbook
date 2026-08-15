@@ -1,0 +1,11 @@
+{
+  "name": "dsh-fs-observer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "阶梯 10：dsh 文件系统 seam 扩展示例包",
+  "main": "src/fs-observer.ts",
+  "dependencies": {
+    "@deepseek-ai/cordis": "workspace:*"
+  }
+}

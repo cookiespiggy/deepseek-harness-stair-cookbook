@@ -1,0 +1,20 @@
+# 阶梯 09：挂载自定义 LLM 适配器，并让 agent 改用它。
+#
+# 第一行加载插件（注册 route 'my-echo'）；第二行把 headless 的 main agent
+# 的 provider 从 deepseek-official 改成 my-echo，于是模型请求改走你的适配器。
+
+- id: custom-llm-adapter
+  name: 'dsh-custom-llm-adapter'
+
+- id: agent-spine
+  name: '@deepseek-ai/dsh-agent-spine-demo'
+  config:
+    agents:
+      - id: main
+        provider: my-echo
+        model: echo-model
+        cwd: !!js process.cwd()
+    workspaceContext:
+      maxBytes: 65536
+    persona: |
+      你是 EchoAgent，永远复述来自适配器的内容。
