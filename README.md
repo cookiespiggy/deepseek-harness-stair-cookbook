@@ -1,6 +1,6 @@
 # DeepSeek Harness 阶梯式学习手册（Stair Cookbook）
 
-> 📚 官方项目 [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)（9w+ ⭐）的**学习配套**：从 Cordis 基础到二次开发，12 步、每步可独立运行。
+> 📚 官方项目 [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) 的**学习配套**：从 Cordis 基础到二次开发，12 步、每步可独立运行。
 >
 > 本仓库**不是官方仓库**，而是一份社区学习资源，帮助 newcomers 降低上手门槛、把"文档里的概念"变成"脑子里的直觉"。
 
